@@ -27,8 +27,12 @@ If you use Claude, ask it for the icon inside of this repository: the skill in
   has the permission `automation`, with a reason that says what it repeats and how it is stopped.
 - **It does not get things for free.**
 - **It is yours.** Pictures and code you may share. Say where they come from if they are not yours.
-- **It can be read.** The code is reviewed by a person: names, comments and files in English, few dependencies, no `build.rs`,
+- **It can be read.** The code is reviewed by a person: names and files in English, few dependencies, no `build.rs`,
   nothing downloaded while it is built. The texts for the player can be in any language.
+- **It has no comments.** The names, the types and the tests say what the code does: no `//`, `/* */` or `//!`, and no `///` to explain
+  a type, a field or a function. The line with `///` of a command, a key, a menu or a `#[tool]` and its input is not a comment:
+  the player or the AI reads it. Write another only for something the code cannot say and somebody would undo without knowing
+  it, such as a workaround, in one line.
 
 ## After it is accepted
 
